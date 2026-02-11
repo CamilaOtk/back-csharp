@@ -1,0 +1,254 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Example.API</name>
+    </assembly>
+    <members>
+        <member name="M:Example.API.Controllers.Auth.AuthController.Authenticate(Example.API.Models.Auth.Auth)">
+             <summary>
+             Authenticate JWT TOKEN.
+             </summary>
+             <param name="model"></param>
+             <returns>Authenticating a User and Generating a Token</returns>
+             <remarks>
+             Sample example request:
+            
+                 POST Auth/Login
+                 {
+                    "Email": "example@example.com",
+                    "Password": "123"
+                 }
+             </remarks>
+             <response code="200">Returns the newly generate token</response>
+             <response code="400">Error in authentication</response>
+             <response code="404">register not found</response>
+        </member>
+        <member name="M:Example.API.Controllers.Auth.AuthController.ValidvalidatTokenarUsuario">
+            <summary>
+            Check validity token
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Example.API.Controllers.EmailActionController.Get(Example.Domain.Entities.Interfaces.Entities.QueryFiltros{Example.Application.DTOs.EmailAction.EmailActionDto})">
+            <summary>
+            List all email actions
+            </summary>
+            <param name="model"></param>
+            <returns>List from doctors</returns>
+            <response code="200">Returns list of email actions</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailActionController.GetById(System.Int32)">
+            <summary>
+            Get by email action
+            </summary>
+            <param name="id"></param>
+            <returns>Doctor</returns>
+            <response code="200">Return email action selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailActionController.Add(Example.Application.DTOs.EmailAction.EmailActionDto.EmailActionPOST)">
+            <summary>
+            Create email action
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new email action</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailActionController.Update(System.Int32,Example.Application.DTOs.EmailAction.EmailActionDto.EmailActionPUT)">
+            <summary>
+            Update email action
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Email action updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailActionController.Remove(System.Int32)">
+            <summary>
+            Delete email action
+            </summary>
+            <param name="id"></param>
+            <response code="202">Email action deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailController.Get(Example.Domain.Entities.Interfaces.Entities.QueryFiltros{Example.Application.DTOs.Email.EmailDto})">
+            <summary>
+            List all emails
+            </summary>
+            <param name="model"></param>
+            <returns>List from doctors</returns>
+            <response code="200">Returns list of emails</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailController.GetById(System.Int32)">
+            <summary>
+            Get by email
+            </summary>
+            <param name="id"></param>
+            <returns>Doctor</returns>
+            <response code="200">Return email selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailController.Add(Example.Application.DTOs.Email.EmailDto.EmailPOST)">
+            <summary>
+            Create email
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new email</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailController.Update(System.Int32,Example.Application.DTOs.Email.EmailDto.EmailPUT)">
+            <summary>
+            Update email
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Email updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.EmailController.Remove(System.Int32)">
+            <summary>
+            Delete email
+            </summary>
+            <param name="id"></param>
+            <response code="202">Email deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.HtmlPDFController.Create(Microsoft.AspNetCore.Http.IFormFile,Example.Application.DTOs.HtmlPDF.PostHtml)">
+            <summary>
+            Create html template
+            </summary>
+            <param name="model"></param>
+            <param name="file"></param>
+            <response code="201">Return new html to pdf</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.HtmlPDFController.Generator(Example.Application.DTOs.HtmlPDF.GeneratorPDF)">
+            <summary>
+            Generator pdf
+            </summary>
+            <param name="generatorPDF"></param>
+            <response code="201">Return new html to pdf</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.HtmlPDFController.Remove(System.Int32)">
+            <summary>
+            Delete html
+            </summary>
+            <param name="id"></param>
+            <response code="202">Note in html deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.Get(Example.Domain.Entities.Interfaces.Entities.QueryFiltros{Example.Application.DTOs.User.UserDto})">
+            <summary>
+            List all users
+            </summary>
+            <param name="model"></param>
+            <returns>List from users</returns>
+            <response code="200">Returns list of users</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.GetById(System.Int32)">
+            <summary>
+            Get by user
+            </summary>
+            <param name="id"></param>
+            <returns>user</returns>
+            <response code="200">Return user selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.Add(Example.Application.DTOs.User.UserPost)">
+            <summary>
+            Create user
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.AddDefaultUser(Example.Application.DTOs.User.UserPostDefault)">
+            <summary>
+            Create Default user
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image user
+            </summary>
+            <param name="id">Id User</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image user
+            </summary>
+            <param name="id">Id User</param>
+            <response code="200">Return user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.Update(System.Int32,Example.Application.DTOs.User.UserPUT)">
+            <summary>
+            Update user
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">User updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Example.API.Controllers.UserController.Remove(System.Int32)">
+            <summary>
+            Delete user
+            </summary>
+            <param name="id"></param>
+            <response code="202">user deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+    </members>
+</doc>

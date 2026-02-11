@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>netcoreapp3.1</TargetFramework>
+		<Nullable>enable</Nullable>
+		<UserSecretsId>3ee04a79-ce16-4f32-a699-38ff5db15a82</UserSecretsId>
+		<DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+		<DockerfileContext>..\..</DockerfileContext>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+		<WarningLevel>3</WarningLevel>
+		<NoWarn>1701;1702;1591</NoWarn>
+		<DocumentationFile>..\GitHub\Example-API\UI\Example.API\Example.API.xml</DocumentationFile>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+		<NoWarn>1701;1702;1591</NoWarn>
+		<DocumentationFile>..\Example-API\UI\Example.API\Example.API.xml</DocumentationFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\..\.editorconfig" Link=".editorconfig" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Amazon.Lambda.APIGatewayEvents" Version="2.4.0" />
+		<PackageReference Include="Autofac" Version="6.2.0" />
+		<PackageReference Include="Autofac.Extensions.DependencyInjection" Version="7.1.0" />
+		<PackageReference Include="AWS.Logger.AspNetCore" Version="3.2.0" />
+		<PackageReference Include="AWS.Logger.Log4net" Version="3.2.1" />
+		<PackageReference Include="AWS.Logger.NLog" Version="3.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication" Version="2.2.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="3.1.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Hosting" Version="2.2.7" />
+		<PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.14.0" />
+		<PackageReference Include="MySql.Data" Version="9.6.0" />
+		<PackageReference Include="MySqlConnector" Version="2.5.0" />
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.1.5" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\Application\Example.Application\Example.Application.csproj" />
+		<ProjectReference Include="..\..\AWS\Example.AWS.S3.Bucket\Example.AWS.S3.Bucket.csproj" />
+		<ProjectReference Include="..\..\Infrastructure\Example.Infrastructure.Helper\Example.Infrastructure.Helper.csproj" />
+		<ProjectReference Include="..\..\Infrastructure\Example.Infrastruture.Notification\Example.Infrastruture.Notification.csproj" />
+		<ProjectReference Include="..\..\Infrastructure\Example.Infrastruture\Example.Infrastruture.csproj" />
+	</ItemGroup>
+
+	<ProjectExtensions>
+		<VisualStudio><UserProperties /></VisualStudio>
+	</ProjectExtensions>
+
+
+</Project>

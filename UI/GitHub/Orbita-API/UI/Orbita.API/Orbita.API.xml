@@ -1,0 +1,1869 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Orbita.API</name>
+    </assembly>
+    <members>
+        <member name="M:Orbita.API.Controllers.AlertController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Alert.Alert})">
+            <summary>
+            List all alerts
+            </summary>
+            <param name="model"></param>
+            <returns>List from alerts</returns>
+            <response code="200">Returns list of alerts</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AlertController.GetProductNoLinked(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Product.Product})">
+            <summary>
+            List all products no linked tha a alert
+            </summary>
+            <param name="model"></param>
+            <returns>List from products</returns>
+            <response code="200">Returns list of products</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Orbita.API.Controllers.AlertController.GetAlertsByClassificationId(System.Int32)" -->
+        <member name="M:Orbita.API.Controllers.AlertController.GetById(System.Int32)">
+            <summary>
+            Get by alert
+            </summary>
+            <param name="id"></param>
+            <returns>Alert</returns>
+            <response code="200">Return alert selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AlertController.Add(Orbita.Application.DTOs.Alert.Alert.AlertPOST)">
+            <summary>
+            Create alert
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new doctor</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AlertController.Update(System.Int32,Orbita.Application.DTOs.Alert.Alert.AlertPUT)">
+            <summary>
+            Update alert
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Alert updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AlertController.Remove(System.Int32)">
+            <summary>
+            Delete alert
+            </summary>
+            <param name="id"></param>
+            <response code="202">Alert deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AlertController.AlterStatus(System.Int32)">
+            <summary>
+            Alter active
+            </summary>
+            <param name="id"></param>
+            <response code="204">Updated alert</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Article.Article})">
+            <summary>
+            List all articles
+            </summary>
+            <param name="model"></param>
+            <returns>List from articles</returns>
+            <response code="200">Returns list of articles</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.GetById(System.Int32)">
+            <summary>
+            Get by article
+            </summary>
+            <param name="id"></param>
+            <returns>article</returns>
+            <response code="200">Return article selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.Count(System.String)">
+            <summary>
+            Quantity of articles
+            </summary>
+            <param name="model"></param>
+            <returns>Quantity of articles</returns>
+            <response code="200">Returns quantity surgeries</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.Add(Orbita.Application.DTOs.Article.Article.ArticlePOST)">
+            <summary>
+            Create article
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new article</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.Update(System.Int32,Orbita.Application.DTOs.Article.Article.ArticlePUT)">
+            <summary>
+            Update article
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Article updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.Remove(System.Int32)">
+            <summary>
+            Delete article
+            </summary>
+            <param name="id"></param>
+            <response code="202">Article deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image article
+            </summary>
+            <param name="id">Id Article</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return article</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.AddPDF(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert pdf file
+            </summary>
+            <response code="200">Return pdf</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ArticleController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image article
+            </summary>
+            <param name="id">Id Article</param>
+            <response code="200">Return article</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Author.Author})">
+            <summary>
+            List all authors
+            </summary>
+            <param name="model"></param>
+            <returns>List from authors</returns>
+            <response code="200">Returns list of authors</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.GetById(System.Int32)">
+            <summary>
+            Get by author
+            </summary>
+            <param name="id"></param>
+            <returns>Author</returns>
+            <response code="200">Return author selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.Add(Orbita.Application.DTOs.Author.Author.AuthorPOST)">
+            <summary>
+            Create author
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new author</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.Update(System.Int32,Orbita.Application.DTOs.Author.Author.AuthorPUT)">
+            <summary>
+            Update author
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">author updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.Remove(System.Int32)">
+            <summary>
+            Delete author
+            </summary>
+            <param name="id"></param>
+            <response code="202">author deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image author
+            </summary>
+            <param name="id">Id Author</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return author</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.AuthorController.DeleteImage(System.Int32)">
+            <summary>
+            Delete photo author
+            </summary>
+            <param name="id">Id Author</param>
+            <response code="200">Return author</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.Auth.AuthController.Authenticate(Orbita.API.Models.Auth)">
+             <summary>
+             Authenticate JWT TOKEN.
+             </summary>
+             <param name="model"></param>
+             <returns>Authenticating a User and Generating a Token</returns>
+             <remarks>
+             Sample example request:
+            
+                 POST Auth/Login
+                 {
+                    "Email": "example@example.com",
+                    "Password": "123"
+                 }
+             </remarks>
+             <response code="200">Returns the newly generate token</response>
+             <response code="400">Error in authentication</response>
+             <response code="404">register not found</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.Auth.AuthController.Permissions">
+            <summary>
+            Get all Permissions API
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Orbita.API.Controllers.Auth.AuthController.ValidvalidatTokenarUsuario">
+            <summary>
+            Check validity token
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:Orbita.API.Controllers.CategoryController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Category.Category})">
+            <summary>
+            List all categories
+            </summary>
+            <param name="model"></param>
+            <returns>List from categories</returns>
+            <response code="200">Returns list of categories</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.CategoryController.GetById(System.Int32)">
+            <summary>
+            Get by category
+            </summary>
+            <param name="id"></param>
+            <returns>Category</returns>
+            <response code="200">Return category selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.CategoryController.Add(Orbita.Application.DTOs.Category.Category.CategoryPOST)">
+            <summary>
+            Create category
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new category</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.CategoryController.Update(System.Int32,Orbita.Application.DTOs.Category.Category.CategoryPUT)">
+            <summary>
+            Update category
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">category updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.CategoryController.Remove(System.Int32)">
+            <summary>
+            Delete category
+            </summary>
+            <param name="id"></param>
+            <response code="202">Category deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Classification.Classification})">
+            <summary>
+            List all Classifications
+            </summary>
+            <param name="model"></param>
+            <returns>List from classifications</returns>
+            <response code="200">Returns list de classifications</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.GetById(System.Int32)">
+            <summary>
+            Get by classification
+            </summary>
+            <param name="id"></param>
+            <returns>Classification</returns>
+            <response code="200">Return classification selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.Add(Orbita.Application.DTOs.Classification.Classification.ClassificationPOST)">
+            <summary>
+            Create classification
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new classification</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.Update(System.Int32,Orbita.Application.DTOs.Classification.Classification.ClassificationPUT)">
+            <summary>
+            Update classification
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Classification updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.Remove(System.Int32)">
+            <summary>
+            Delete classification
+            </summary>
+            <param name="id"></param>
+            <response code="202">Classification deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image classification
+            </summary>
+            <param name="id">Id Classification</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return classification</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClassificationController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image classification
+            </summary>
+            <param name="id">Id Classification</param>
+            <response code="200">Return classification</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Client.Client})">
+            <summary>
+            List all clients
+            </summary>
+            <param name="model"></param>
+            <returns>List from clients</returns>
+            <response code="200">Returns list of clients</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.GetById(System.Int32)">
+            <summary>
+            Get by client
+            </summary>
+            <param name="id"></param>
+            <returns>Client</returns>
+            <response code="200">Return client selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.Add(Orbita.Application.DTOs.Client.Client)">
+            <summary>
+            Create client
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new client</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.Update(System.Int32,Orbita.Application.DTOs.Client.Client.ClientPUT)">
+            <summary>
+            Update client
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Client updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.Remove(System.Int32)">
+            <summary>
+            Delete client
+            </summary>
+            <param name="id"></param>
+            <response code="202">Cient deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image client
+            </summary>
+            <param name="id">Id Client</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return client</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ClientController.DeleteImage(System.Int32)">
+            <summary>
+            Delete photo client
+            </summary>
+            <param name="id">Id Client</param>
+            <response code="200">Return client</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DestinyRaceController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.DestinyRace.DestinyRace})">
+            <summary>
+            List all Destinations Races
+            </summary>
+            <param name="model"></param>
+            <returns>List from races</returns>
+            <response code="200">Returns list of Destinations Races </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DestinyRaceController.Add(Orbita.Application.DTOs.DestinyRace.DestinyRace.DestinyRacePOST)">
+            <summary>
+            Create Race
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new race</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Doctor.Doctor})">
+            <summary>
+            List all doctors
+            </summary>
+            <param name="model"></param>
+            <returns>List from doctors</returns>
+            <response code="200">Returns list of doctors</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.GetById(System.Int32)">
+            <summary>
+            Get by doctor
+            </summary>
+            <param name="id"></param>
+            <returns>Doctor</returns>
+            <response code="200">Return doctor selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.Add(Orbita.Application.DTOs.Doctor.Doctor.DoctorPOST)">
+            <summary>
+            Create doctor
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new doctor</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.Update(System.Int32,Orbita.Application.DTOs.Doctor.Doctor.DoctorPUT)">
+            <summary>
+            Update doctor
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Doctor updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.Remove(System.Int32)">
+            <summary>
+            Delete doctor
+            </summary>
+            <param name="id"></param>
+            <response code="202">Doctor deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image doctor
+            </summary>
+            <param name="id">Id Doctor</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return doctor</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.DoctorController.DeleteImage(System.Int32)">
+            <summary>
+            Delete photo doctor
+            </summary>
+            <param name="id">Id Doctor</param>
+            <response code="200">Return doctor</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailActionController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.EmailAction.EmailAction})">
+            <summary>
+            List all email actions
+            </summary>
+            <param name="model"></param>
+            <returns>List from doctors</returns>
+            <response code="200">Returns list of email actions</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailActionController.GetById(System.Int32)">
+            <summary>
+            Get by email action
+            </summary>
+            <param name="id"></param>
+            <returns>Doctor</returns>
+            <response code="200">Return email action selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailActionController.Add(Orbita.Application.DTOs.EmailAction.EmailAction.EmailActionPOST)">
+            <summary>
+            Create email action
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new email action</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailActionController.Update(System.Int32,Orbita.Application.DTOs.EmailAction.EmailAction.EmailActionPUT)">
+            <summary>
+            Update email action
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Email action updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailActionController.Remove(System.Int32)">
+            <summary>
+            Delete email action
+            </summary>
+            <param name="id"></param>
+            <response code="202">Email action deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Email.Email})">
+            <summary>
+            List all emails
+            </summary>
+            <param name="model"></param>
+            <returns>List from doctors</returns>
+            <response code="200">Returns list of emails</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailController.GetById(System.Int32)">
+            <summary>
+            Get by email
+            </summary>
+            <param name="id"></param>
+            <returns>Doctor</returns>
+            <response code="200">Return email selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailController.Add(Orbita.Application.DTOs.Email.Email.EmailPOST)">
+            <summary>
+            Create email
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new email</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailController.Update(System.Int32,Orbita.Application.DTOs.Email.Email.EmailPUT)">
+            <summary>
+            Update email
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Email updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.EmailController.Remove(System.Int32)">
+            <summary>
+            Delete email
+            </summary>
+            <param name="id"></param>
+            <response code="202">Email deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.HealthInsurance.HealthInsurance})">
+            <summary>
+            List all health insurances
+            </summary>
+            <param name="model"></param>
+            <returns>List from health insurances</returns>
+            <response code="200">Returns list of health insurances</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.GetById(System.Int32)">
+            <summary>
+            Get by health insurance
+            </summary>
+            <param name="id"></param>
+            <returns>Health insurance</returns>
+            <response code="200">Return health insurance selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.Add(Orbita.Application.DTOs.HealthInsurance.HealthInsurance.HealthInsurancePOST)">
+            <summary>
+            Create health insurance
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new health insurance</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.Update(System.Int32,Orbita.Application.DTOs.HealthInsurance.HealthInsurance.HealthInsurancePUT)">
+            <summary>
+            Update health insurance
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Health insurance updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.Remove(System.Int32)">
+            <summary>
+            Delete health insurance
+            </summary>
+            <param name="id"></param>
+            <response code="202">Health insurance deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image health insurance
+            </summary>
+            <param name="id">Id Health Insurance</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return health insurance</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HealthInsuranceController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image health insurance
+            </summary>
+            <param name="id">Id Health Insurance</param>
+            <response code="200">Return health insurance</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.Get(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.GetAtendence(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.GetLastArticles(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.GetHealthDonut(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.GetSurgeryGroups(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.GetDoctorsClassifications(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HomePageController.GetRankDoctors(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Orbita.API.Controllers.HomePageController.GetHistoryAttendance(System.String)" -->
+        <member name="M:Orbita.API.Controllers.HomePageController.GetProducts(System.String)">
+            <summary>
+            List 
+            </summary>
+            <param name="model"></param>
+            <returns>List </returns>
+            <response code="200">Returns </response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Hospital.Hospital})">
+            <summary>
+            List all hospitals
+            </summary>
+            <param name="model"></param>
+            <returns>List from hospitals</returns>
+            <response code="200">Returns hospitals</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.GetById(System.Int32)">
+            <summary>
+            Get by hospital
+            </summary>
+            <param name="id"></param>
+            <returns>hospital</returns>
+            <response code="200">Return hospital selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.Add(Orbita.Application.DTOs.Hospital.Hospital.HospitalPOST)">
+            <summary>
+            Create hospital
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new hospital</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.Update(System.Int32,Orbita.Application.DTOs.Hospital.Hospital.HospitalPUT)">
+            <summary>
+            Update hospital
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">hospital updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.Remove(System.Int32)">
+            <summary>
+            Delete hospital
+            </summary>
+            <param name="id"></param>
+            <response code="202">hospital deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image hospital
+            </summary>
+            <param name="id">Id Hospital</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return hospital</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HospitalController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image hospital
+            </summary>
+            <param name="id">Id Hospital</param>
+            <response code="200">Return hospital</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HtmlPDFController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.HtmlPDF.HtmlPDF})">
+            <summary>
+            List all html to pdf
+            </summary>
+            <param name="model"></param>
+            <returns>List from articles</returns>
+            <response code="200">Returns list of html to pdf</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HtmlPDFController.Create(Microsoft.AspNetCore.Http.IFormFile,Orbita.Application.DTOs.HtmlPDF.PostHtml)">
+            <summary>
+            Create html template
+            </summary>
+            <param name="model"></param>
+            <param name="file"></param>
+            <response code="201">Return new html to pdf</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HtmlPDFController.Generator(Orbita.Application.DTOs.HtmlPDF.GeneratorPDF)">
+            <summary>
+            Generator pdf
+            </summary>
+            <param name="generatorPDF"></param>
+            <response code="201">Return new html to pdf</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.HtmlPDFController.Remove(System.Int32)">
+            <summary>
+            Delete html
+            </summary>
+            <param name="id"></param>
+            <response code="202">Note in html deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ItemClassificationController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.ItemClassification.ItemClassification})">
+            <summary>
+            List all products package
+            </summary>
+            <param name="model"></param>
+            <returns>List from products package</returns>
+            <response code="200">Returns list of products package</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ItemClassificationController.AddList(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.ItemClassification.ItemClassification.ItemClassificationPost})">
+            <summary>
+            Create products package
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new products package</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ItemClassificationController.UpdateList(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.ItemClassification.ItemClassification.ItemClassificationPut})">
+            <summary>
+            Update products package
+            </summary>
+            <param name="model"></param>
+            <response code="201"></response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ItemClassificationController.RemoveList(System.Collections.Generic.IEnumerable{System.Int32})">
+            <summary>
+            Delete products package
+            </summary>
+            <param name="ids"></param>
+            <response code="202">Products package deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PackageController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Package.Package})">
+            <summary>
+            List all packages
+            </summary>
+            <param name="model"></param>
+            <returns>List from packages</returns>
+            <response code="200">Returns áckages</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PackageController.GetById(System.Int32)">
+            <summary>
+            Get by Package
+            </summary>
+            <param name="id"></param>
+            <returns>Package</returns>
+            <response code="200">Return Package selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PackageController.Add(Orbita.Application.DTOs.Package.Package.PackagePOST)">
+            <summary>
+            Create Package
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new Package</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PackageController.Update(System.Int32,Orbita.Application.DTOs.Package.Package.PackagePUT)">
+            <summary>
+            Update Package
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Package updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PackageController.Remove(System.Int32)">
+            <summary>
+            Delete Package
+            </summary>
+            <param name="id"></param>
+            <response code="202">Package deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PermissionController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.ControllerPermission.ControllerPermission})">
+            <summary>
+            List all permissions
+            </summary>
+            <param name="model"></param>
+            <returns>List from permissions</returns>
+            <response code="200">Returns list of permissions</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PermissionController.UpdateStatusController(System.Int32,System.Int32)">
+            <summary>
+            Update permission from controller by type user
+            </summary>
+            <param name="model"></param>
+            <returns>List from products</returns>
+            <response code="200">Return success operation</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.PermissionController.UpdateStatusEndPoint(System.Int32,System.Int32)">
+            <summary>
+            Update permission from end point by type user
+            </summary>
+            <param name="model"></param>
+            <returns>List from products</returns>
+            <response code="200">Return success operation</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Product.Product})">
+            <summary>
+            List all products
+            </summary>
+            <param name="model"></param>
+            <returns>List from products</returns>
+            <response code="200">Returns list of products</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.GetById(System.Int32)">
+            <summary>
+            Get by product
+            </summary>
+            <param name="id"></param>
+            <returns>Product</returns>
+            <response code="200">Return product selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.Add(Orbita.Application.DTOs.Product.Product.ProductPOST)">
+            <summary>
+            Create product
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new product</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.Update(System.Int32,Orbita.Application.DTOs.Product.Product.ProductPUT)">
+            <summary>
+            Update Product
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">product updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.Remove(System.Int32)">
+            <summary>
+            Delete product
+            </summary>
+            <param name="id"></param>
+            <response code="202">product deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image product
+            </summary>
+            <param name="id">Id Product</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return product</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image product
+            </summary>
+            <param name="id">Id Product</param>
+            <response code="200">Return product</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductPackageController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.ProductPackage.ProductPackage})">
+            <summary>
+            List all products package
+            </summary>
+            <param name="model"></param>
+            <returns>List from products package</returns>
+            <response code="200">Returns list of products package</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductPackageController.AddList(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.ProductPackage.ProductPackage.ProductPackagePOST})">
+            <summary>
+            Create products package
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new products package</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductPackageController.UpdateList(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.ProductPackage.ProductPackage.ProductPackagePUT})">
+            <summary>
+            Update products package
+            </summary>
+            <param name="model"></param>
+            <response code="201"></response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.ProductPackageController.RemoveList(System.Collections.Generic.IEnumerable{System.Int32})">
+            <summary>
+            Delete products package
+            </summary>
+            <param name="ids"></param>
+            <response code="202">Products package deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RaceController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Race.Race})">
+            <summary>
+            List all races
+            </summary>
+            <param name="model"></param>
+            <returns>List from races</returns>
+            <response code="200">Returns list of races</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RaceController.GetById(System.Int32)">
+            <summary>
+            Get by id race
+            </summary>
+            <param name="id"></param>
+            <returns>race</returns>
+            <response code="200">Return race selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RaceController.RaceStarted">
+            <summary>
+            Get race started
+            </summary>
+            <param name="id"></param>
+            <returns>race</returns>
+            <response code="200">Return race selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RaceController.Remove(System.Int32)">
+            <summary>
+            Delete by id race
+            </summary>
+            <param name="id"></param>
+            <returns>race</returns>
+            <response code="200">Race deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RaceController.Add(Orbita.Application.DTOs.Race.Race.RacePOST)">
+            <summary>
+            Create Race
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new race</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RaceController.Update(System.Int32,Orbita.Application.DTOs.Race.Race.RacePUT)">
+            <summary>
+            Updated Race
+            </summary>
+            <param name="model"></param>
+            <response code="201">Updated race</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RacePointController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.RacePoint.RacePoint})">
+            <summary>
+            List all races points
+            </summary>
+            <param name="model"></param>
+            <returns>List from races</returns>
+            <response code="200">Returns list of races points</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RacePointController.GetById(System.Int32)">
+            <summary>
+            Get by id race point
+            </summary>
+            <param name="id"></param>
+            <returns>race</returns>
+            <response code="200">Return race point selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.RacePointController.Add(Orbita.Application.DTOs.RacePoint.RacePoint.RacePointPOST)">
+            <summary>
+            Create Race Point
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new race</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.SurgeryAttachment.SurgeryAttachment})">
+            <summary>
+            List all attachments in surgery
+            </summary>
+            <param name="model"></param>
+            <returns>List from attachments in surgery</returns>
+            <response code="200">Returns list of attachments in surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.GetById(System.Int32)">
+            <summary>
+            Get by attachments in surgery
+            </summary>
+            <param name="id"></param>
+            <returns>user</returns>
+            <response code="200">Return attachments in surgery selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.Add(Orbita.Application.DTOs.SurgeryAttachment.SurgeryAttachment.SurgeryAttachmentPOST)">
+            <summary>
+            Create attachments in surgery
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new attachments in surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.AddArray(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.SurgeryAttachment.SurgeryAttachment.SurgeryAttachmentPOST})">
+            <summary>
+            Create a array of attachments in surgery
+            </summary>
+            <param name="models"></param>
+            <response code="201">Return new attachments in surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.AddImage">
+            <summary>
+            Insert image file
+            </summary>
+            <response code="200">Return surgery attachment</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.Update(System.Int32,Orbita.Application.DTOs.SurgeryAttachment.SurgeryAttachment.SurgeryAttachmentPUT)">
+            <summary>
+            Update attachments in surgery
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Note in attachments updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryAttachmentController.Remove(System.Int32)">
+            <summary>
+            Delete attachments in surgery
+            </summary>
+            <param name="id"></param>
+            <response code="202">Attachments in surgery deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.Surgery.Surgery})">
+            <summary>
+            List all surgeries
+            </summary>
+            <param name="model"></param>
+            <returns>List from surgeries</returns>
+            <response code="200">Returns surgeries</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.Count(System.String)">
+            <summary>
+            Quantity of surgeries
+            </summary>
+            <param name="model"></param>
+            <returns>Quantity of surgeries</returns>
+            <response code="200">Returns quantity surgeries</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.GetById(System.Int32)">
+            <summary>
+            Get by surgery
+            </summary>
+            <param name="id"></param>
+            <returns>surgery</returns>
+            <response code="200">Return surgery selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.GetByIdSingle(System.Int32)">
+            <summary>
+            Get by surgery with only single connections
+            </summary>
+            <param name="id"></param>
+            <returns>surgery</returns>
+            <response code="200">Return surgery selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.GetByIdArray(System.Int32)">
+            <summary>
+            Get by surgery with only arrays connections
+            </summary>
+            <param name="id"></param>
+            <returns>surgery</returns>
+            <response code="200">Return surgery selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.Add(Orbita.Application.DTOs.Surgery.Surgery.SurgeryPOST)">
+            <summary>
+            Create surgery
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.Update(System.Int32,Orbita.Application.DTOs.Surgery.Surgery.SurgeryPUT)">
+            <summary>
+            Update surgery
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">Surgery updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.Remove(System.Int32)">
+            <summary>
+            Delete surgery
+            </summary>
+            <param name="id"></param>
+            <response code="202">Surgery deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryController.ConsumeSurgery(System.Int32,System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.SurgeryItems.SurgeryItem.SurgeryItemsPut})">
+            <summary>
+            Delete surgery
+            </summary>
+            <param name="id"></param>
+            <response code="202">Surgery deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.SurgeryGroup.SurgeryGroup})">
+            <summary>
+            List all surgery groups
+            </summary>
+            <param name="model"></param>
+            <returns>List from surgery groups</returns>
+            <response code="200">Returns list of surgery groups</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupController.GetById(System.Int32)">
+            <summary>
+            Get by surgery group
+            </summary>
+            <param name="id"></param>
+            <returns>Surgery Group</returns>
+            <response code="200">Return surgery group selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupController.Add(Orbita.Application.DTOs.SurgeryGroup.SurgeryGroup.SurgeryGroupPOST)">
+            <summary>
+            Create surgery group
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new surgery group</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupController.Update(System.Int32,Orbita.Application.DTOs.SurgeryGroup.SurgeryGroup.SurgeryGroupPUT)">
+            <summary>
+            Update surgery group
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">surgery group updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupController.Remove(System.Int32)">
+            <summary>
+            Delete surgery group
+            </summary>
+            <param name="id"></param>
+            <response code="202">Surgery Group deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupTypeController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.SurgeryGroupType.SurgeryGroupType})">
+            <summary>
+            List all surgery groups
+            </summary>
+            <param name="model"></param>
+            <returns>List from surgery groups</returns>
+            <response code="200">Returns list of surgery groups</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupTypeController.AddList(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.SurgeryGroupType.SurgeryGroupType.SurgeryGroupTypePOST})">
+            <summary>
+            Create surgery group
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new surgery group</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryGroupTypeController.RemoveList(System.Collections.Generic.IEnumerable{System.Int32})">
+            <summary>
+            Delete surgery group
+            </summary>
+            <param name="ids"></param>
+            <response code="202">Surgery Group deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryInstrumentatorController.ChangeStatusInstrumentator(System.Int32,System.Int32)">
+            <summary>
+            Change instrumentator status in surgery
+            </summary>
+            <param name="id"></param>
+            <response code="202">Status instrumentator changed in surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryItemController.GetBySurgeryId(System.Int32)">
+            <summary>
+            Get SurgeryItems by surgery id
+            </summary>
+            <param name="surgeryId"></param>
+            <response code="202">List surgery items</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryNoteController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.SurgeryNote.SurgeryNote})">
+            <summary>
+            List all notes in surgery
+            </summary>
+            <param name="model"></param>
+            <returns>List from notes in surgery</returns>
+            <response code="200">Returns list of notes in surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryNoteController.GetById(System.Int32)">
+            <summary>
+            Get by note in surgery
+            </summary>
+            <param name="id"></param>
+            <returns>user</returns>
+            <response code="200">Return note in surgery selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryNoteController.Add(Orbita.Application.DTOs.SurgeryNote.SurgeryNote.NoteSurgeryPOST)">
+            <summary>
+            Create note in surgery
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new note in surgery</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeClassificationController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.SurgeryTypeClassification.SurgeryTypeClassification})">
+            <summary>
+            List all surgeries classifications
+            </summary>
+            <param name="model"></param>
+            <returns>List from surgery classification</returns>
+            <response code="200">Returns list of surgery classification</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeClassificationController.AddList(System.Collections.Generic.IEnumerable{Orbita.Application.DTOs.SurgeryTypeClassification.SurgeryTypeClassification.SurgeryTypeClassificationPOST})">
+            <summary>
+            Create surgery classification
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new surgery classification</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeClassificationController.RemoveList(System.Collections.Generic.IEnumerable{System.Int32})">
+            <summary>
+            Delete surgery classification
+            </summary>
+            <param name="ids"></param>
+            <response code="202">Surgery classification deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.SurgeryType.SurgeryType})">
+            <summary>
+            List all types surgeries
+            </summary>
+            <param name="model"></param>
+            <returns>List from surgeries</returns>
+            <response code="200">Returns surgeries</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.GetById(System.Int32)">
+            <summary>
+            Get by SurgeryType
+            </summary>
+            <param name="id"></param>
+            <returns>SurgeryType</returns>
+            <response code="200">Return SurgeryType selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.Add(Orbita.Application.DTOs.SurgeryType.SurgeryType.SurgeryTypePOST)">
+            <summary>
+            Create SurgeryType
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new SurgeryType</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.Update(System.Int32,Orbita.Application.DTOs.SurgeryType.SurgeryType.SurgeryTypePUT)">
+            <summary>
+            Update Type Surgery
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">SurgeryType updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image SurgeryType
+            </summary>
+            <param name="id">Id SurgeryType</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return SurgeryType</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image type surgery
+            </summary>
+            <param name="id">Id SurgeryType</param>
+            <response code="200">Return SurgeryType</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.SurgeryTypeController.Remove(System.Int32)">
+            <summary>
+            Delete SurgeryType
+            </summary>
+            <param name="id"></param>
+            <response code="202">SurgeryType deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.TermUserController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.TermUser.TermUser})">
+            <summary>
+            List all Terms
+            </summary>
+            <param name="model"></param>
+            <returns>List from races</returns>
+            <response code="200">Returns list of terms</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.TermUserController.GetById(System.Int32)">
+            <summary>
+            Get by id TermUser
+            </summary>
+            <param name="id"></param>
+            <returns>TermUser</returns>
+            <response code="200">Return TermUser selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.TermUserController.GetByUserId(System.Int32)">
+            <summary>
+            Get by userId TermUser
+            </summary>
+            <param name="userId"></param>
+            <returns>TermUser</returns>
+            <response code="200">Return TermUser selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.TermUserController.Add(Orbita.Application.DTOs.TermUser.TermUser.TermUserPOST)">
+            <summary>
+            Create TermUser
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new TermUser</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserArticleController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.UserArticle.UserArticle})">
+            <summary>
+            List all users per articles
+            </summary>
+            <param name="model"></param>
+            <returns>List from users per articles</returns>
+            <response code="200">Returns list of users per articles</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserArticleController.GetByUserId(System.Int32)">
+            <summary>
+            Get users articles by userId
+            </summary>
+            <param name="model"></param>
+            <returns>List from users per articles</returns>
+            <response code="200">Returns list of users per articles</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserArticleController.Add(Orbita.Application.DTOs.UserArticle.UserArticle.UserArticlePOST)">
+            <summary>
+            Create users per articles
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new users per articles</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.Get(Orbita.Domain.Entities.QueryFiltros{Orbita.Application.DTOs.User.User})">
+            <summary>
+            List all users
+            </summary>
+            <param name="model"></param>
+            <returns>List from users</returns>
+            <response code="200">Returns list of users</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.GetById(System.Int32)">
+            <summary>
+            Get by user
+            </summary>
+            <param name="id"></param>
+            <returns>user</returns>
+            <response code="200">Return user selected</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.Add(Orbita.Application.DTOs.User.UserPost)">
+            <summary>
+            Create user
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.AddDefaultUser(Orbita.Application.DTOs.User.UserPostDefault)">
+            <summary>
+            Create Default user
+            </summary>
+            <param name="model"></param>
+            <response code="201">Return new user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.AddImage(System.Int32,Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            Insert image user
+            </summary>
+            <param name="id">Id User</param>
+            <param name="file">IFormFile (file)</param>
+            <response code="200">Return user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.DeleteImage(System.Int32)">
+            <summary>
+            Delete image user
+            </summary>
+            <param name="id">Id User</param>
+            <response code="200">Return user</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.Update(System.Int32,Orbita.Application.DTOs.User.UserPUT)">
+            <summary>
+            Update user
+            </summary>
+            <param name="id"></param>
+            <param name="model"></param>
+            <response code="204">User updated</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+        <member name="M:Orbita.API.Controllers.UserController.Remove(System.Int32)">
+            <summary>
+            Delete user
+            </summary>
+            <param name="id"></param>
+            <response code="202">user deleted</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
+    </members>
+</doc>
