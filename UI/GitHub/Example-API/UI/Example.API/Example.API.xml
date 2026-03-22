@@ -166,6 +166,16 @@
             <response code="403">Invalid token</response>
             <response code="404">Result contains notifications</response>
         </member>
+        <member name="M:Example.API.Controllers.ScrumController.Get">
+            <summary>
+            List strings
+            </summary>
+            <returns>List from strings</returns>
+            <response code="200">Returns list of strings</response>
+            <response code="400">Error in authentication</response>
+            <response code="403">Invalid token</response>
+            <response code="404">Result contains notifications</response>
+        </member>
         <member name="M:Example.API.Controllers.UserController.Get(Example.Domain.Entities.Interfaces.Entities.QueryFiltros{Example.Application.DTOs.User.UserDto})">
             <summary>
             List all users

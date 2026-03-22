@@ -8,13 +8,10 @@ namespace Example.Domain.Entities.Base
 {
     public abstract class BaseEntity : Notifiable
     {
-        [Description("ColumnTable=Id;")]
-        public virtual int Id { get; set; }
-
-        [Description("ColumnTable=DataCriacao;")]
+        [Description("ColumnTable=createdAt;")]
         public DateTime CreatedAt { get; set; }
 
-        [Description("ColumnTable=UltimaAtualizacao;")]
+        [Description("ColumnTable=updatedAt;")]
         public DateTime? UpdatedAt { get; set; }
 
         public string[] GetDescriptionsPropertys()

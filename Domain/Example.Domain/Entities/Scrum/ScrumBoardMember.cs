@@ -9,6 +9,8 @@ namespace Example.Domain.Entities.Scrum
     {
         public Guid BoardId { get; set; }
         public Guid MemberId { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
 
         public ScrumBoard Board { get; set; } = null!;
         public ScrumMember Member { get; set; } = null!;

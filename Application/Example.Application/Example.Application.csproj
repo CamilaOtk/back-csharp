@@ -13,4 +13,8 @@
     <ProjectReference Include="..\..\PDF\Example.PDF\Example.PDF.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Interfaces\Scrum\" />
+  </ItemGroup>
+
 </Project>

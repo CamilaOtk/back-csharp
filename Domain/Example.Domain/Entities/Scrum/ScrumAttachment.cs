@@ -8,6 +8,8 @@ namespace Example.Domain.Entities.Scrum
     public class ScrumAttachment : BaseEntity
     {
         public Guid Id { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
 
         public Guid CardId { get; set; }
 

@@ -7,6 +7,8 @@ namespace Example.Domain.Entities.Scrum
     public class ScrumMember : BaseEntity
     {
         public Guid Id { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
 
         public string Name { get; set; } = null!;
         public string? Avatar { get; set; }

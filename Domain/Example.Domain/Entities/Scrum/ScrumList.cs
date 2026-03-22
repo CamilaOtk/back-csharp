@@ -9,6 +9,8 @@ namespace Example.Domain.Entities.Scrum
     public class ScrumList : BaseEntity
     {
         public Guid Id { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
 
         public Guid BoardId { get; set; }
         public string Title { get; set; } = null!;

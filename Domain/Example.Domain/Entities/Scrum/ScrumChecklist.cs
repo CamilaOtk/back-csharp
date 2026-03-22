@@ -8,6 +8,8 @@ namespace Example.Domain.Entities.Scrum
     public class ScrumChecklist : BaseEntity
     {
         public Guid Id { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
 
         public Guid CardId { get; set; }
         public string Title { get; set; } = null!;
